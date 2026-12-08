@@ -116,3 +116,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 106 - Draw with Compose Canvas and Build Custom Layouts](chapters/106-compose-canvas-and-custom-layouts.md)
 - [Chapter 107 - Handle Compose Focus, Keyboard, IME, and Insets](chapters/107-compose-focus-keyboard-ime-and-insets.md)
 - [Chapter 108 - Work with Android Fragments and Their Lifecycle](chapters/108-android-fragments-and-view-lifecycle.md)
+- [Chapter 109 - Restore ViewModel State After Process Death](chapters/109-restore-viewmodel-state-after-process-death.md)

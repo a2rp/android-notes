@@ -128,3 +128,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 118 - Create Android App Shortcuts](chapters/118-create-android-app-shortcuts.md)
 - [Chapter 119 - Build Adaptive Android Layouts](chapters/119-build-adaptive-android-layouts.md)
 - [Chapter 120 - Measure Android Performance Regressions](chapters/120-measure-android-performance-regressions.md)
+- [Chapter 121 - Work with Bluetooth Low Energy](chapters/121-work-with-bluetooth-low-energy.md)

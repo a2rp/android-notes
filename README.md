@@ -108,3 +108,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 098 - Plan a Personal Android Learning Roadmap](chapters/098-plan-a-personal-android-learning-roadmap.md)
 - [Chapter 099 - Use Kotlin Interfaces, Inheritance, and Delegation](chapters/099-kotlin-interfaces-inheritance-and-delegation.md)
 - [Chapter 100 - Use Kotlin Generics and Reified Types](chapters/100-kotlin-generics-and-reified-types.md)
+- [Chapter 101 - Model Errors with Sealed Types and Exceptions](chapters/101-kotlin-sealed-types-and-error-handling.md)

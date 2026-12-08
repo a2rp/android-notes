@@ -132,3 +132,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 122 - Read and Write NFC Tags](chapters/122-read-and-write-nfc-tags.md)
 - [Chapter 123 - Use Android Sensors](chapters/123-use-android-sensors.md)
 - [Chapter 124 - Authenticate with Android Biometrics](chapters/124-authenticate-with-android-biometrics.md)
+- [Chapter 125 - Build Maps and Location Screens](chapters/125-build-maps-and-location-screens.md)

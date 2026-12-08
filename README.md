@@ -118,3 +118,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 108 - Work with Android Fragments and Their Lifecycle](chapters/108-android-fragments-and-view-lifecycle.md)
 - [Chapter 109 - Restore ViewModel State After Process Death](chapters/109-restore-viewmodel-state-after-process-death.md)
 - [Chapter 110 - Apply Dependency Injection with Scopes and Qualifiers](chapters/110-dependency-injection-scopes-and-qualifiers.md)
+- [Chapter 111 - Use Room Transactions, Indexes, and Database Tests](chapters/111-room-transactions-indexes-and-database-tests.md)

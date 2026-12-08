@@ -143,3 +143,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 133 - Test Android Screenshots and Visual Changes](chapters/133-test-android-screenshots-and-visual-changes.md)
 - [Chapter 134 - Build Apps for Wear OS](chapters/134-build-for-wear-os.md)
 - [Chapter 135 - Build Apps for Android TV](chapters/135-build-for-android-tv.md)
+- [Chapter 136 - Build for Android Automotive](chapters/136-build-for-android-automotive.md)

@@ -144,3 +144,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 134 - Build Apps for Wear OS](chapters/134-build-for-wear-os.md)
 - [Chapter 135 - Build Apps for Android TV](chapters/135-build-for-android-tv.md)
 - [Chapter 136 - Build for Android Automotive](chapters/136-build-for-android-automotive.md)
+- [Chapter 137 - Bridge Java and Kotlin](chapters/137-bridge-java-and-kotlin.md)

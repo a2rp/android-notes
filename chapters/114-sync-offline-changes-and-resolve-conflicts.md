@@ -68,7 +68,9 @@ data class PendingUpdate(
     val attemptCount: Int = 0
 )
 
-data class VersionedTask(val id: Long, val title: String, val version: Long)\n\nsuspend fun updateTitleOfflineFirst(task: VersionedTask, title: String) = database.withTransaction {
+data class VersionedTask(val id: Long, val title: String, val version: Long)
+
+suspend fun updateTitleOfflineFirst(task: VersionedTask, title: String) = database.withTransaction {
     taskDao.update(task.copy(title = title))
     outboxDao.insert(
         PendingUpdate(
@@ -86,4 +88,5 @@ The transaction updates the local view and records the outgoing change together.
 ## Chapter recap
 
 Reliable sync needs a durable outbox, duplicate-safe retries, a clear conflict policy, and deletion markers when needed. Keep local writes atomic with queued work and let domain rules determine how edits are merged.
+
 

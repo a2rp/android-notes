@@ -112,3 +112,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 102 - Work with Kotlin Flow, StateFlow, and SharedFlow](chapters/102-kotlin-flow-stateflow-and-sharedflow.md)
 - [Chapter 103 - Test Coroutines and Flows Deterministically](chapters/103-test-coroutines-and-flows-deterministically.md)
 - [Chapter 104 - Use Jetpack Compose Side Effects](chapters/104-compose-side-effects-and-effect-apis.md)
+- [Chapter 105 - Handle Compose Gestures, Drag, Swipe, and Scrolling](chapters/105-compose-gestures-drag-swipe-and-scrolling.md)

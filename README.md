@@ -136,3 +136,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 126 - Play Audio and Video with Media3](chapters/126-play-audio-and-video-with-media3.md)
 - [Chapter 127 - Record and Manage Media](chapters/127-record-and-manage-media.md)
 - [Chapter 128 - Share and Open Files with Intents](chapters/128-share-and-open-files-with-intents.md)
+- [Chapter 129 - Verify and Test Android App Links](chapters/129-verify-and-test-android-app-links.md)

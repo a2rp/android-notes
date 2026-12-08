@@ -124,3 +124,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 114 - Synchronize Offline Changes and Resolve Conflicts](chapters/114-sync-offline-changes-and-resolve-conflicts.md)
 - [Chapter 115 - Manage Authentication, Sessions, and Token Refresh](chapters/115-android-authentication-sessions-and-token-refresh.md)
 - [Chapter 116 - Send Push Notifications with Firebase Cloud Messaging](chapters/116-push-notifications-with-firebase-cloud-messaging.md)
+- [Chapter 117 - Build Android App Widgets](chapters/117-build-android-app-widgets.md)

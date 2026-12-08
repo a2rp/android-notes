@@ -130,3 +130,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 120 - Measure Android Performance Regressions](chapters/120-measure-android-performance-regressions.md)
 - [Chapter 121 - Work with Bluetooth Low Energy](chapters/121-work-with-bluetooth-low-energy.md)
 - [Chapter 122 - Read and Write NFC Tags](chapters/122-read-and-write-nfc-tags.md)
+- [Chapter 123 - Use Android Sensors](chapters/123-use-android-sensors.md)

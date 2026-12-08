@@ -138,3 +138,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 128 - Share and Open Files with Intents](chapters/128-share-and-open-files-with-intents.md)
 - [Chapter 129 - Verify and Test Android App Links](chapters/129-verify-and-test-android-app-links.md)
 - [Chapter 130 - Automate Android Builds with CI](chapters/130-automate-android-builds-with-ci.md)
+- [Chapter 131 - Shrink and Check Android Release Builds](chapters/131-shrink-and-check-android-release-builds.md)

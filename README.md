@@ -114,3 +114,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 104 - Use Jetpack Compose Side Effects](chapters/104-compose-side-effects-and-effect-apis.md)
 - [Chapter 105 - Handle Compose Gestures, Drag, Swipe, and Scrolling](chapters/105-compose-gestures-drag-swipe-and-scrolling.md)
 - [Chapter 106 - Draw with Compose Canvas and Build Custom Layouts](chapters/106-compose-canvas-and-custom-layouts.md)
+- [Chapter 107 - Handle Compose Focus, Keyboard, IME, and Insets](chapters/107-compose-focus-keyboard-ime-and-insets.md)

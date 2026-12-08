@@ -133,3 +133,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 123 - Use Android Sensors](chapters/123-use-android-sensors.md)
 - [Chapter 124 - Authenticate with Android Biometrics](chapters/124-authenticate-with-android-biometrics.md)
 - [Chapter 125 - Build Maps and Location Screens](chapters/125-build-maps-and-location-screens.md)
+- [Chapter 126 - Play Audio and Video with Media3](chapters/126-play-audio-and-video-with-media3.md)

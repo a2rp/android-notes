@@ -107,3 +107,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 097 - Complete Android Coding Challenges with Solutions](chapters/097-complete-android-coding-challenges-with-solutions.md)
 - [Chapter 098 - Plan a Personal Android Learning Roadmap](chapters/098-plan-a-personal-android-learning-roadmap.md)
 - [Chapter 099 - Use Kotlin Interfaces, Inheritance, and Delegation](chapters/099-kotlin-interfaces-inheritance-and-delegation.md)
+- [Chapter 100 - Use Kotlin Generics and Reified Types](chapters/100-kotlin-generics-and-reified-types.md)

@@ -110,3 +110,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 100 - Use Kotlin Generics and Reified Types](chapters/100-kotlin-generics-and-reified-types.md)
 - [Chapter 101 - Model Errors with Sealed Types and Exceptions](chapters/101-kotlin-sealed-types-and-error-handling.md)
 - [Chapter 102 - Work with Kotlin Flow, StateFlow, and SharedFlow](chapters/102-kotlin-flow-stateflow-and-sharedflow.md)
+- [Chapter 103 - Test Coroutines and Flows Deterministically](chapters/103-test-coroutines-and-flows-deterministically.md)

@@ -141,3 +141,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 131 - Shrink and Check Android Release Builds](chapters/131-shrink-and-check-android-release-builds.md)
 - [Chapter 132 - Add Privacy-safe Crash Reporting](chapters/132-add-privacy-safe-crash-reporting.md)
 - [Chapter 133 - Test Android Screenshots and Visual Changes](chapters/133-test-android-screenshots-and-visual-changes.md)
+- [Chapter 134 - Build Apps for Wear OS](chapters/134-build-for-wear-os.md)

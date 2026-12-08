@@ -121,3 +121,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 111 - Use Room Transactions, Indexes, and Database Tests](chapters/111-room-transactions-indexes-and-database-tests.md)
 - [Chapter 112 - Load Large Lists with Paging](chapters/112-load-large-lists-with-paging.md)
 - [Chapter 113 - Design an Offline-first Android App](chapters/113-design-an-offline-first-android-app.md)
+- [Chapter 114 - Synchronize Offline Changes and Resolve Conflicts](chapters/114-sync-offline-changes-and-resolve-conflicts.md)

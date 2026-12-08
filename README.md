@@ -139,3 +139,4 @@ Start with Chapter 001 and continue in order. Try each exercise before reading i
 - [Chapter 129 - Verify and Test Android App Links](chapters/129-verify-and-test-android-app-links.md)
 - [Chapter 130 - Automate Android Builds with CI](chapters/130-automate-android-builds-with-ci.md)
 - [Chapter 131 - Shrink and Check Android Release Builds](chapters/131-shrink-and-check-android-release-builds.md)
+- [Chapter 132 - Add Privacy-safe Crash Reporting](chapters/132-add-privacy-safe-crash-reporting.md)

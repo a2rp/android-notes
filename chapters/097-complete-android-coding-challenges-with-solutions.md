@@ -119,3 +119,7 @@ The function is immutable and easy to test without Android dependencies.
 ## Chapter recap
 
 The challenges combine collections, Flows, repositories, validation, WorkManager, and tests. Focus on immutable transformations, cancellation, explicit state, and safe retries.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

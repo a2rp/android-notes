@@ -62,3 +62,7 @@ This small function demonstrates an all-checks gate. A real release process shou
 ## Chapter recap
 
 A release requires more than compiling. Verify configuration, versioning, upgrade behavior, privacy, accessibility, security, and the final signed artifact before distribution.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

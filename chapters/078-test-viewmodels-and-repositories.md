@@ -102,3 +102,7 @@ The ViewModel must map thrown errors to `LessonState.Error` for the first assert
 ## Chapter recap
 
 Fake repositories and APIs make tests repeatable. Verify UI state from the outside, control coroutine scheduling, and use in-memory databases when actual query behavior matters.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

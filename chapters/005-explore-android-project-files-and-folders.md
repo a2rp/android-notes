@@ -215,3 +215,7 @@ The exact package path depends on the project. The key is to group production co
 - The manifest declares app information and Android components.
 - Resources keep reusable assets and user-facing text organized.
 - Do not edit generated files or commit secrets and machine-specific output.
+
+## References
+
+- [Android Developers documentation](https://developer.android.com/guide); [Android app fundamentals](https://developer.android.com/guide/components/fundamentals)

@@ -160,3 +160,7 @@ With a generated binding, set `binding.completeButton.setOnClickListener { onCom
 - ViewBinding provides typed references for layout IDs.
 - Use resources for text and dp/sp for dimensions.
 - Respect view lifecycle and accessibility when maintaining View-based screens.
+
+## References
+
+- [Android Developers documentation](https://developer.android.com/guide); [Views and layouts](https://developer.android.com/develop/ui/views/layout/declaring-layout)

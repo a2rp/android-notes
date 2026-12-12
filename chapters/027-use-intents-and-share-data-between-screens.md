@@ -164,3 +164,7 @@ The repository must enforce the access rule. A valid numeric ID alone does not g
 - Pass small identifiers and load current data in the destination.
 - Validate input and authorization.
 - Do not place secrets in Intent extras.
+
+## References
+
+- [Android Developers documentation](https://developer.android.com/guide); [Intents and intent filters](https://developer.android.com/guide/components/intents-filters)

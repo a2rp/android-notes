@@ -165,3 +165,7 @@ The positive-ID check handles malformed input, while authorization remains a sep
 - Export only components that need external access.
 - Request permissions only for real features and handle user denial.
 - Inspect merged manifest output when declarations come from libraries or variants.
+
+## References
+
+- [Android Developers documentation](https://developer.android.com/guide); [Android app manifest guide](https://developer.android.com/guide/topics/manifest/)

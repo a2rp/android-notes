@@ -73,3 +73,7 @@ This avoids an out-of-bounds exception and gives the caller a deliberate fallbac
 ## Chapter recap
 
 Use the exception and first app-owned stack frame to find a root cause. Add purposeful safe logs, inspect state with breakpoints, handle expected failures at useful boundaries, and protect private data.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

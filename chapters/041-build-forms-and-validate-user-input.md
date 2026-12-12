@@ -173,3 +173,7 @@ The UI can display the error and keep the raw field value for editing. A real sa
 - Use keyboard options for convenience, not as a security check.
 - Communicate errors with text, not color alone.
 - UI, domain, and server validation have different responsibilities.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

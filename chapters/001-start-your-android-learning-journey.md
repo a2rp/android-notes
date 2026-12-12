@@ -227,3 +227,9 @@ Understand Android project files: true
 - Android manages screen lifecycles, so important state needs a plan.
 - Compose is a modern UI approach, while XML and Views remain useful to recognize.
 - Ask for only the device permissions that a feature needs.
+
+## Official references
+
+- [Android Developers: Build your first app](https://developer.android.com/courses/android-basics-compose/course) — an official beginner path for Android development.
+- [Android Developers](https://developer.android.com/) — platform documentation, tools, and app-development guides.
+

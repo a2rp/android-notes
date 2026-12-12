@@ -183,3 +183,7 @@ The caller can control outer placement through `modifier`; the component owns it
 - Use dp for layout and sp for text.
 - Theme values and Material components help provide consistency and accessibility.
 - Reusable components should accept a modifier and expose clear inputs.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

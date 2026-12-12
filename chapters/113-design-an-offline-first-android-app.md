@@ -83,3 +83,7 @@ The list remains sourced from the local database while refresh runs. On failure 
 ## Chapter recap
 
 An offline-first design starts with local reads and a repository that synchronizes remote updates into local storage. Define which writes can be queued, which require online confirmation, and how stale data is communicated.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

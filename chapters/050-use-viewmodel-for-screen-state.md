@@ -159,3 +159,7 @@ The UI can call `retry` from an error action. The ViewModel owns the transition,
 - Collect state in a lifecycle-aware way.
 - Keep Activity references and persistent storage out of the ViewModel itself.
 - Use saved state for small restorable values and repositories for durable data.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

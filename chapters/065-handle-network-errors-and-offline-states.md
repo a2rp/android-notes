@@ -114,3 +114,7 @@ The database Flow can continue supplying cached lessons while refresh runs. A vi
 ## Chapter recap
 
 Classify network failures, preserve cancellation, retry only suitable transient operations, and offer cached data when possible. Keep error messages safe and actionable, and make retry limits clear.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

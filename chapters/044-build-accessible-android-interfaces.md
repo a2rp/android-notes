@@ -140,3 +140,7 @@ The Checkbox exposes selection semantics, a text status provides a non-color cue
 - Support touch, focus, screen-reader use, and text scaling.
 - Pair color with another cue and provide actionable error text.
 - Combine automated checks with real interaction testing.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

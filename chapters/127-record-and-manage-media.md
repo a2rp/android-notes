@@ -99,3 +99,7 @@ This avoids path separators and control characters, but a filename is not a comp
 ## Chapter recap
 
 Recording features need explicit user action, clear state, safe storage, and reliable resource cleanup. Handle failures and interruptions, use scoped storage, and follow the platform's foreground capture rules when recording continues beyond the screen.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

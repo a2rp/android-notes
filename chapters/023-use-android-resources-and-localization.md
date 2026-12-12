@@ -194,3 +194,7 @@ A translated resource file in a language-qualified `values` folder should define
 - Placeholders let translators adjust word order.
 - Provide sensible default resources and optional locale-specific versions.
 - Size assets for their actual use and accessibility needs.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

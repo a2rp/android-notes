@@ -135,3 +135,7 @@ The mapper converts absent descriptions to an empty display value and exposes on
 ## Chapter recap
 
 Model serialized data deliberately. Map field names, handle optional values and unknown keys according to the API contract, and convert DTOs into domain models at the data boundary.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

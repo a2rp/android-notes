@@ -170,3 +170,7 @@ The state is a Compose-observed integer. The event handler enforces the upper bo
 - Keep state near its consumers and group related screen fields.
 - Choose local, saved, or persistent state according to its lifetime.
 - Define valid states so loading, error, and success behavior stays understandable.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

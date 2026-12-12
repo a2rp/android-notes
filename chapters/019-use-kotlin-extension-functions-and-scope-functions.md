@@ -196,3 +196,7 @@ The extension keeps formatting behavior next to the value type while remaining a
 - `apply` configures an object and returns it.
 - `also` performs a small extra action and returns the same object.
 - Prefer straightforward code over unnecessary scope-function chains.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

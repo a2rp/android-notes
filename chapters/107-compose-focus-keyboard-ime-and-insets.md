@@ -123,3 +123,7 @@ The Next action moves focus to password and Done submits. Production validation 
 ## Chapter recap
 
 Focus, IME actions, and window insets are part of responsive UI. Request focus deliberately, keep fields visible when the keyboard opens, and test navigation with touch, keyboard, and accessibility tools.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -71,3 +71,7 @@ For a valid result, navigate to a lesson destination and load it through the rep
 ## Chapter recap
 
 Deep links connect external entry points to app destinations. Restrict and validate routes, handle malformed or missing resources, manage the back stack, and enforce access control independently of the link.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

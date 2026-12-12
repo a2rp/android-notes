@@ -171,3 +171,7 @@ fun CompletionLabel(completed: Int, total: Int) {
 - Keep composables focused on UI descriptions.
 - Use observable state for values that should update the interface.
 - Move long-running work to a state holder or properly scoped effect.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -161,3 +161,7 @@ The production UI dependency is available to app code. The unit test dependency 
 - Use the wrapper to keep the Gradle version consistent.
 - Scope dependencies to production or the appropriate kind of test.
 - Diagnose the first relevant build error and avoid adding unused libraries.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

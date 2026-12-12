@@ -130,3 +130,7 @@ This design separates the picker path from camera use, requests camera access on
 - Handle denial, limited access, and revocation gracefully.
 - Prefer narrow user-selected access when it meets the need.
 - Access does not imply permission to retain or share data without limits.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

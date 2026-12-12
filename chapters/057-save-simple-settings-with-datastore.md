@@ -135,3 +135,7 @@ A ViewModel can expose this Flow as screen state and call the suspend setter in 
 - Keep storage behind a repository and expose observable state.
 - Use a database for structured records and richer queries.
 - Avoid blocking the main thread during persistence operations.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

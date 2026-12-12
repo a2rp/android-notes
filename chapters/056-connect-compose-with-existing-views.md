@@ -145,3 +145,7 @@ The composable passes the current selected color down and reports changes up. A 
 - Tie composition and View lifetimes to the correct owner.
 - Pass state down and events up across the boundary.
 - Test accessibility, sizing, focus, and cleanup in mixed screens.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -79,3 +79,7 @@ Filtering by account prevents accidental cross-account display when the DAO is a
 ## Chapter recap
 
 Minimize local sensitive data, choose storage by data shape and lifetime, protect keys with platform mechanisms, scope records to accounts, review backups, and clear session data deliberately.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

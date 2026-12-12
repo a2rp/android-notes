@@ -103,3 +103,7 @@ The exhaustive `when` ensures each expected state has a UI response. The interna
 ## Chapter recap
 
 Use sealed models for finite expected states and exceptions for exceptional failures or violated contracts. Catch errors at meaningful boundaries, handle specific cases, and preserve coroutine cancellation.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

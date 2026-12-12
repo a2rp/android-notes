@@ -101,3 +101,7 @@ class ActiveTaskService : Service() {
 ## Chapter recap
 
 Services are components, not threads. Choose them only for component work that needs their lifecycle. Use WorkManager for deferrable persistent jobs, foreground services for allowed user-noticeable ongoing tasks, and lifecycle scopes for screen-bound work.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

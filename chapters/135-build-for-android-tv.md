@@ -74,3 +74,7 @@ For `[true, false, true]` at index `0`, the next enabled index is `2`. In a Comp
 ## Chapter recap
 
 Android TV interfaces should work from a distance and entirely with a remote. Make focus visible, keep navigation predictable, minimize text entry, and test every path with directional input.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

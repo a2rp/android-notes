@@ -79,3 +79,7 @@ A real project should seed test state before launching the screen, such as throu
 ## Chapter recap
 
 Instrumentation tests validate integrated Android behavior on a device. Keep test data isolated, avoid live external services, verify permission paths, and reserve slower device tests for behaviors that need the Android runtime.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

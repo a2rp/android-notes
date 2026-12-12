@@ -69,3 +69,7 @@ These placeholder names illustrate selecting non-secret endpoint configuration. 
 
 Use build types and flavors to produce controlled app variations. Keep endpoint and feature configuration explicit, secrets outside the client, and test each variant you intend to ship.
 
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

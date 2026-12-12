@@ -148,3 +148,7 @@ The reducer keeps transition logic explicit. A production feature may preserve p
 - Keep raw technical errors out of user-facing text.
 - Consider retaining cached content during refresh.
 - Ensure retries are safe for the operation being repeated.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

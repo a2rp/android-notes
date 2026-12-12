@@ -44,3 +44,7 @@ For each value, choose storage and explain why:
 ## Chapter recap
 
 Android development combines component lifecycles, UI state, local and remote data, background work, security, testing, and release practices. The key skill is choosing the right owner and boundary for each responsibility.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

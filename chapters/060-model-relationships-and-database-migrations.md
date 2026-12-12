@@ -159,3 +159,7 @@ Add foreign keys from `EnrollmentEntity.learnerId` to `LearnerEntity.learnerId` 
 ## Chapter recap
 
 Use foreign keys and junction tables to model relationships without duplicating data. Version schema changes and provide tested migrations so returning users keep their records when the app is updated.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

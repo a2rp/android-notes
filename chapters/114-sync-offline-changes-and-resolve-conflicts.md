@@ -90,3 +90,7 @@ The transaction updates the local view and records the outgoing change together.
 Reliable sync needs a durable outbox, duplicate-safe retries, a clear conflict policy, and deletion markers when needed. Keep local writes atomic with queued work and let domain rules determine how edits are merged.
 
 
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -60,3 +60,7 @@ The plan totals 255 minutes and includes one project-focused day. A realistic sc
 ## Final recap
 
 Learn fundamentals in order, practice through small projects, test and debug your work, and revisit topics over time. Build understanding by explaining and adapting concepts, not only by finishing a checklist.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

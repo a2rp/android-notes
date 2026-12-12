@@ -130,3 +130,7 @@ This solution exposes an observable state and supports retry. A production versi
 ## Chapter recap
 
 Keep remote calls in a data layer. Repositories translate network outcomes into app results, ViewModels expose screen state, and composables render it. Reuse clients, handle expected errors, and let coroutine cancellation work normally.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

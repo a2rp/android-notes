@@ -105,3 +105,7 @@ If the limit is exceeded, discard the partial destination. Run file I/O off the 
 ## Chapter recap
 
 Use Android document pickers and content URIs for file access and sharing. Grant the least access needed, stream large files, validate untrusted content, and avoid exposing private paths.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -140,3 +140,7 @@ The list passes only a stable ID. The detail state holder loads authorized data 
 - Use stable routes and pass small arguments.
 - Validate route data and load full records from the repository.
 - Back behavior should match the user's navigation path.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

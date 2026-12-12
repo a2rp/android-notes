@@ -98,3 +98,7 @@ Ignore unrecognized query parameters unless the feature explicitly defines them.
 ## Chapter recap
 
 Verified App Links associate HTTPS domains with an app, but input validation and authorization remain the app's responsibility. Declare narrow filters, verify signing configuration, test edge cases, and use a safe fallback.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

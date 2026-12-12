@@ -99,3 +99,7 @@ The offset stays within plus or minus 80 dp. To finish the feature, add a labele
 ## Chapter recap
 
 Use built-in interaction modifiers where possible. Custom gestures require careful state, bounds, cancellation, nested scroll behavior, and accessible alternatives.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -73,3 +73,7 @@ The navigation setup must place `taskId` into the saved state handle. The task i
 ## Chapter recap
 
 ViewModels handle configuration changes but not process death. Save lightweight screen inputs and IDs with saved state, and keep durable records in storage that can be reloaded.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -135,3 +135,7 @@ The ViewModel can emit a message event, and the Activity or composable consumes 
 - Never keep an Activity context in a long-lived singleton or ViewModel.
 - Give each piece of state an owner and lifetime that fit its use.
 - Persist important user data outside transient UI objects.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -82,3 +82,7 @@ class LessonViewModel(repository: LessonRepository) : ViewModel() {
 ## Chapter recap
 
 Paging handles large datasets in chunks. Use a PagingSource and Pager, display load states with retry, and add a RemoteMediator when remote pages must populate a local source of truth.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

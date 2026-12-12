@@ -189,3 +189,7 @@ The total is fixed, while the completed count changes, so their declarations exp
 - Use `var` when reassignment is necessary.
 - Use `const val` only for suitable compile-time constants.
 - Choose names that communicate purpose.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

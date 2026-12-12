@@ -209,3 +209,7 @@ For a `LessonWelcomeCard("Compose basics", 25) { }`, the screen shows the title,
 - Layout composables arrange smaller UI pieces.
 - Modifiers add sizing, spacing, alignment, and behavior.
 - Pass data into composables and user actions out through callbacks.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

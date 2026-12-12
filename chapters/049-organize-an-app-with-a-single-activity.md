@@ -119,3 +119,7 @@ The Activity hosts the root. Navigation changes the destination. Screens render 
 - Keep platform hosting, navigation, UI, state, and data responsibilities distinct.
 - Validate external entry points such as notifications and deep links.
 - Existing apps can migrate incrementally; single Activity is a design choice.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -161,3 +161,7 @@ The component uses paired semantic roles for error and normal states. Verify tha
 - Typography roles create hierarchy while respecting font scaling.
 - Test light, dark, dynamic, and high-text-scale situations.
 - Consistency should improve clarity, not override readability.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

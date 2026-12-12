@@ -86,3 +86,7 @@ For an old startup time of `1000.0` ms and a new time of `900.0` ms, the result 
 ## Chapter recap
 
 Use repeatable macrobenchmarks for user journeys, microbenchmarks for focused operations, and Baseline Profiles for frequently used code paths. Record the environment, compare repeated results, and optimize the measured bottleneck.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

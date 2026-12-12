@@ -99,3 +99,7 @@ The visual remains a ring while assistive technology receives a text description
 ## Chapter recap
 
 Canvas handles custom drawing and `Layout` controls measurement and placement. These APIs are powerful but low-level, so add semantics, support layout direction and constraints, and prefer standard components when they fit.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

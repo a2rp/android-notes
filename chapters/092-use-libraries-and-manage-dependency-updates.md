@@ -66,3 +66,7 @@ If a dependency has no clear purpose or cannot pass review, do not add or update
 ## Chapter recap
 
 Centralize dependency versions, add only necessary libraries, inspect transitive changes, and update incrementally. Build success is one check among behavior tests, compatibility, license, and security review.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

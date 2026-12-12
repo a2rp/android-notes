@@ -109,3 +109,7 @@ The output recalculates when either the task list or query changes. A larger dat
 ## Chapter recap
 
 Cold Flow starts per collector. StateFlow represents current state, while SharedFlow broadcasts values with configured replay and buffering. Use operators to transform streams, share work intentionally, collect with lifecycle awareness, and preserve cancellation.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

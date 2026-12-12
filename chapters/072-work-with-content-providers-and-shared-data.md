@@ -95,3 +95,7 @@ The function reads using the granted URI permission, closes the stream, and repo
 ## Chapter recap
 
 Content providers share data through controlled URIs. Query only needed data, close cursors and streams, use picker access for user-selected items, and share app files through restricted content URIs.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

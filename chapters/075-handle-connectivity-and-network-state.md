@@ -70,3 +70,7 @@ The word “Hint” is deliberate: even a validated network does not promise tha
 ## Chapter recap
 
 Connectivity APIs help the app react to network changes, but they cannot guarantee a particular server is reachable. Treat them as hints, scope callbacks, and design requests, caching, and retries for interruptions.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -231,3 +231,7 @@ The property setter is private, so callers change the state through the class me
 - Member functions operate on object state.
 - `object` creates one shared instance; use it deliberately.
 - Encapsulation protects valid state transitions.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -270,3 +270,7 @@ The model keeps related values together, and the function turns that data into d
 - Functions accept parameters and can return values.
 - Data classes are useful for simple models.
 - Nullable types make the possibility of missing data visible in code.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

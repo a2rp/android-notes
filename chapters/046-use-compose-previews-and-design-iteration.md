@@ -153,3 +153,7 @@ Create similar preview functions for `Loading` and `Ready(listOf("Kotlin", "Comp
 - Previews do not replace runtime, interaction, or accessibility testing.
 - Keep data access separate from presentational UI.
 - Iterate in small steps and verify on real targets.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

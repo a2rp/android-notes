@@ -69,3 +69,7 @@ Unknown state is treated conservatively. Production behavior must use the state 
 ## Chapter recap
 
 Automotive apps must fit their supported car environment and minimize driver distraction. Use category-appropriate car libraries and templates, defer complex tasks until parked, handle vehicle lifecycle and connectivity, and test only in safe environments.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

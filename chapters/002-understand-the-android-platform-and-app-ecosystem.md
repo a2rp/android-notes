@@ -204,3 +204,7 @@ The design does not make location permission mandatory. It checks results and pr
 - Platform versions and device types affect compatibility and interface design.
 - Permission decisions can change, so apps must handle denied access.
 - Background work should match the user's task and respect battery limits.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

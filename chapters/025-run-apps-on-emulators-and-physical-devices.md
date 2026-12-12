@@ -162,3 +162,7 @@ This prints six combinations. In a real project, record expected and actual resu
 - Treat debugging access and logs carefully.
 - Test screen sizes, permissions, connectivity, and supported platform versions.
 - Reproduce crashes and inspect the first relevant app-owned trace line.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

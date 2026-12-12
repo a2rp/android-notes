@@ -81,3 +81,7 @@ The repository should apply a timeout and request only the accuracy needed. The 
 ## Chapter recap
 
 Location is sensitive. Ask in context, choose approximate or precise access based on actual need, track only as long as necessary, minimize stored data, and make denial a supported path.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

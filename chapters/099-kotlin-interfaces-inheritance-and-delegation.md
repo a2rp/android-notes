@@ -187,3 +187,7 @@ class WelcomePresenter(private val service: GreetingService) {
 ## Chapter recap
 
 Use interfaces for capabilities, abstract classes for meaningful shared state, inheritance for true substitutable types, and delegation to forward behavior. These patterns make dependencies replaceable and Android code easier to test.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

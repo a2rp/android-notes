@@ -128,3 +128,7 @@ For `LessonDto(42, "Kotlin basics", 15, true)`, `displayLabel()` returns `Kotlin
 ## Chapter recap
 
 HTTP requests and responses carry data and status. JSON represents structured values. Use suitable methods, interpret status codes, model optional fields carefully, and keep network work away from the UI thread.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

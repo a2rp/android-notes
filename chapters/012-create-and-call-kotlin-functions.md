@@ -247,3 +247,7 @@ The zero-total case is handled before division, preventing a division-by-zero er
 - Named and default arguments can make calls clearer.
 - Focused functions are easier to test and change.
 - Composable functions can reuse UI structure with different parameters.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

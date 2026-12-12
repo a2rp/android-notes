@@ -88,3 +88,7 @@ This comparison is intentionally simple. Equal dimensions and a stable rendering
 ## Chapter recap
 
 Screenshot tests catch visual regressions when state and rendering conditions are controlled. Combine image comparison with semantic and interaction tests, review golden changes, and cover important themes, sizes, and text scales.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -116,3 +116,7 @@ The transaction prevents a successful debit from being committed without its cre
 ## Chapter recap
 
 Use transactions when related writes must stay consistent, add indexes only for measured query needs, and test Room queries against an in-memory database. Validate both successful operations and failure rollback behavior.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

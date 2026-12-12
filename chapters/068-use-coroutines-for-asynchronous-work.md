@@ -121,3 +121,7 @@ The requests overlap in time. If one fails, the scope cancels the other. If part
 ## Chapter recap
 
 Use lifecycle-owned scopes, correct dispatchers, and structured concurrency. Treat cancellation as normal control flow, make repositories main-safe, and use Flow or StateFlow for observable data.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

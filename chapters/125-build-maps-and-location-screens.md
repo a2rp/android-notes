@@ -102,3 +102,7 @@ Use `places.filter { it.hasValidCoordinates() }.minByOrNull { distanceKm(user, i
 ## Chapter recap
 
 Map screens can display places independently from device location. Validate coordinates, request location in context, provide accessible list alternatives, handle permission and network states, and explain that location measurements are approximate.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

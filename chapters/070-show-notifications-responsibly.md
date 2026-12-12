@@ -109,3 +109,7 @@ Before calling this function, ensure the channel exists and that the app has not
 ## Chapter recap
 
 Create channels, request permission appropriately, use safe tap actions, and write privacy-conscious notification text. Make notifications useful and easy for people to control.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

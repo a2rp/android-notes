@@ -156,3 +156,7 @@ Expected output is `Good morning`. The fake makes the result deterministic witho
 - Fakes let tests cover outcomes without real infrastructure.
 - Choose dependency scopes that match object lifetimes.
 - Use a framework when it solves real object-wiring complexity.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

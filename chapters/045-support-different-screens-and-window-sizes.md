@@ -131,3 +131,7 @@ The selection is state, while the arrangement adapts to available width. The sel
 - Account for insets, keyboard, resizing, rotation, and fold posture.
 - Preserve meaningful state when the layout changes.
 - Test representative compact, medium, and expanded windows.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

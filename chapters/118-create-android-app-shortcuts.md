@@ -115,3 +115,7 @@ Use the returned value to request navigation. Before displaying account data, ve
 ## Chapter recap
 
 Shortcuts provide fast entry points from the launcher. Choose focused destinations, distinguish static, dynamic, and pinned shortcuts, keep dynamic entries current, protect private information, and validate all shortcut input before navigating.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

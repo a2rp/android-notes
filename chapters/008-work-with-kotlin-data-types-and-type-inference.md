@@ -228,3 +228,7 @@ Converting the sum to `Double` before division preserves the fractional part. Re
 - Integer division discards fractions.
 - Convert values deliberately and parse user input safely.
 - Nullability is represented explicitly with nullable types such as `String?`.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

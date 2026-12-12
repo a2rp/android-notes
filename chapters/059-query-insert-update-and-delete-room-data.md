@@ -179,3 +179,7 @@ A caller should trim and validate `newTitle` before calling `rename`, then check
 ## Chapter recap
 
 Room DAOs declare inserts, queries, updates, and deletes. Use stable IDs, parameterized SQL, asynchronous calls, and narrow delete conditions. Repositories provide a clean boundary between the database and the rest of the app.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

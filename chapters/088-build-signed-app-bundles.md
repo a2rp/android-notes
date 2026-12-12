@@ -61,3 +61,7 @@ Use a complete secure configuration for the alias and key password as well. The 
 ## Chapter recap
 
 Sign release artifacts with a protected production identity. Keep keys and passwords out of source control, verify the artifact metadata and signature, and test installation and upgrades before distribution.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

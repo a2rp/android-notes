@@ -153,3 +153,7 @@ The example uses model types introduced earlier and assumes the appropriate coro
 - Interfaces and fakes make behavior easier to test.
 - Keep architecture proportional to the app's complexity.
 - Avoid screen code reaching directly into databases or network clients.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

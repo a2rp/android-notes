@@ -88,3 +88,7 @@ Collection stops when the view is not started and resumes when it becomes active
 ## Chapter recap
 
 Fragments have both a component lifecycle and a separate view lifecycle. Use the view lifecycle for UI observation, clear view references, pass small arguments, and persist important data outside the Fragment instance.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

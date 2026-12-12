@@ -97,3 +97,7 @@ The bit mask converts Kotlin's signed `Byte` to an integer from 0 through 255. A
 ## Chapter recap
 
 BLE apps discover nearby peripherals, connect through GATT, and exchange small asynchronous messages. Request version-appropriate permissions, limit scans, manage connection resources, validate received data, and make sensitive actions explicit.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

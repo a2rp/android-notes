@@ -89,3 +89,7 @@ The screen must assign `task-input` to its text field and expose the add action 
 ## Chapter recap
 
 Test Compose through semantics: query, interact, and assert what users can perceive. Cover meaningful states, use tags carefully, and prefer controlled asynchronous work over timing sleeps.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

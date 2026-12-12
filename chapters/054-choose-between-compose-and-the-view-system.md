@@ -113,3 +113,7 @@ Keep the Activity or Fragment and map View in place. Embed a `ComposeView` in th
 - Interop enables gradual changes.
 - Migrate one bounded feature at a time and test lifecycle and accessibility.
 - Choose a UI approach based on project needs rather than fashion alone.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

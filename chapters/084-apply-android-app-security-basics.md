@@ -72,3 +72,7 @@ Input validation rejects invalid IDs, while the repository/server authorization 
 ## Chapter recap
 
 Apply least privilege at component and data boundaries. Validate untrusted input, protect credentials and logs, verify release configuration, and enforce authorization where the data is controlled.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

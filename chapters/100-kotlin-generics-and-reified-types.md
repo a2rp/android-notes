@@ -143,3 +143,7 @@ fun <T> LoadState<T>.valueOrNull(): T? =
 ## Chapter recap
 
 Generics connect input and output types safely. Bounds require capabilities, variance describes producer and consumer positions, and reified type parameters allow limited runtime type checks inside inline functions.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

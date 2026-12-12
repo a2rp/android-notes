@@ -64,3 +64,7 @@ class StepsViewModel(private val repository: StepsRepository) : ViewModel() {
 ## Chapter recap
 
 Reduce unnecessary background activity, stop sensors and location when no longer needed, and avoid long-lived references to screens. Measure realistic sessions to identify excessive energy and memory use.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

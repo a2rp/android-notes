@@ -140,3 +140,7 @@ For `completed = 3` and `total = 4`, the label is `75% complete`. For zero total
 - Use `animate*AsState` for a single target value and transitions for related values.
 - Keep motion purposeful, brief, and optional where possible.
 - App state remains the source of truth; animation only presents the transition.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

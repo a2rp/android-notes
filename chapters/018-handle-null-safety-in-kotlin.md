@@ -206,3 +206,7 @@ The example trims surrounding whitespace and rejects missing or blank values. A 
 - Elvis provides a fallback.
 - Validate optional user input before using it.
 - Avoid `!!` because a missing value can crash the app.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

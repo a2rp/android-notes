@@ -205,3 +205,7 @@ The function validates both inputs before multiplying and returns a value so dif
 - Default arguments support common values without repeated call-site detail.
 - Nullable return types represent cases where a result may not exist.
 - Validate data at the boundary where it enters a function.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

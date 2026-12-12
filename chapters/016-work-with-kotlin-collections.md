@@ -225,3 +225,7 @@ Expected results include the unique title set `{Lists, Maps}`, the completed tit
 - Maps associate keys with values.
 - `map` transforms items, `filter` selects items, and aggregate functions summarize them.
 - Handle empty collections and missing keys safely.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

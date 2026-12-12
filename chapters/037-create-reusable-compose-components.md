@@ -189,3 +189,7 @@ The parent owns the progress values and decides what `onContinue` does. The comp
 - Stateless components are easier to reuse and test.
 - Accept a Modifier and apply it to the root element.
 - Keep component APIs focused and avoid speculative configuration.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

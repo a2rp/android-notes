@@ -109,3 +109,7 @@ This rejects whitespace, control characters, and unexpected markup. After valida
 ## Chapter recap
 
 NFC enables close-range tag interactions. Check hardware and adapter state, manage reader mode with lifecycle, validate all tag data, confirm writes, and provide a fallback for unsupported devices.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -156,3 +156,7 @@ A positive ID check prevents a missing extra from being treated as a valid task.
 - Receivers respond briefly to broadcasts.
 - Providers expose structured data through a controlled boundary.
 - Component exposure and incoming data must be designed securely.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

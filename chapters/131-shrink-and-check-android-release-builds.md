@@ -84,3 +84,7 @@ An empty result means these checklist items are marked complete. It does not pro
 ## Chapter recap
 
 R8 and resource shrinking improve release size and optimization when tested carefully. Keep rules narrow, preserve the exact mapping file, test the minified release variant, and never rely on obfuscation to hide secrets.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

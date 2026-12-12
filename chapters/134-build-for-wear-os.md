@@ -78,3 +78,7 @@ Injecting the clock makes the function easy to test. A production interface shou
 ## Chapter recap
 
 Wear OS calls for short, glanceable, battery-aware experiences. Design for round screens and multiple inputs, use tiles and complications selectively, and make stale or private data states clear.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

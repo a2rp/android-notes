@@ -69,3 +69,7 @@ This allowlist prevents accidental inclusion of fields such as `email`, `token`,
 ## Chapter recap
 
 Diagnostics help improve reliability when they are focused and privacy-aware. Separate crash reporting from analytics, use safe structured context, retain mapping files for releases, and verify consent and opt-out behavior.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

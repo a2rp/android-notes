@@ -139,3 +139,7 @@ Exact callbacks can vary with the platform window and transition. Save important
 - Visible and foreground are different states.
 - Store each kind of data at a scope appropriate to its lifetime.
 - Avoid retaining Activity references beyond the Activity's lifecycle.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

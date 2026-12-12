@@ -155,3 +155,7 @@ The parent owns the value. The control receives it and reports changes, so it do
 - Keep the state owner as low as possible while meeting sharing needs.
 - Stateless components are easier to reuse, preview, and test.
 - Avoid duplicate state and direct child mutation of parent-owned data.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

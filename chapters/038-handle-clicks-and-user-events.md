@@ -186,3 +186,7 @@ In an Android app, expose query and results through observable UI state so Compo
 - Text fields and toggles report new values through callbacks.
 - Model complex events explicitly for testability.
 - Provide accessible controls and guard important actions against duplication.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

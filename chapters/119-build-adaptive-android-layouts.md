@@ -102,3 +102,7 @@ For a width of `390`, the result is `SinglePane`. For a width of `1000`, it is `
 ## Chapter recap
 
 Adaptive UI responds to available window space and posture. Use current window size classes, preserve state across layout changes, support resizing and multi-window, and treat foldable features as enhancements rather than requirements.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

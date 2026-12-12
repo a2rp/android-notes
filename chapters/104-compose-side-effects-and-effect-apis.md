@@ -127,3 +127,7 @@ The listener is registered once for the current monitor and removed when the mon
 ## Chapter recap
 
 Compose effects provide controlled lifetimes for asynchronous work and external resources. Pick the effect based on ownership, key it deliberately, clean up registrations, and keep business logic in the ViewModel or data layer.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

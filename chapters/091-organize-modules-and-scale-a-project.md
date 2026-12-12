@@ -62,3 +62,7 @@ This graph avoids a dependency from domain back to UI. The app or dependency inj
 ## Chapter recap
 
 Use modules to enforce meaningful boundaries, not as a goal by themselves. Keep dependency flow one-way, expose small APIs, and balance modularity benefits against Gradle and maintenance costs.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

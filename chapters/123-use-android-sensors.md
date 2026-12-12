@@ -100,3 +100,7 @@ For `previous = 10`, `current = 14`, and `alpha = 0.25`, the result is 11. A nul
 ## Chapter recap
 
 Sensors provide changing measurements whose availability, timing, and noise vary by device. Check capabilities, collect only while needed, use suitable rates and filters, account for coordinates and timestamps, and treat sensor data as private.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -164,3 +164,7 @@ The description conveys the image's relationship to the course, and the button t
 - Give informative images and icon-only actions useful accessibility labels.
 - Use Material buttons to get familiar semantics and interaction behavior.
 - Handle remote image loading asynchronously with placeholders and fallbacks.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

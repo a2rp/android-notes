@@ -95,3 +95,7 @@ The initial operation loads only the summary needed for the home screen. Recomme
 ## Chapter recap
 
 Profile startup and interactions before changing code. Keep the first frame lightweight, identify main-thread work and jank, then optimize the measured bottleneck and benchmark again.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -90,3 +90,7 @@ If the project has product flavors, use the matching variant tasks, such as `tes
 ## Chapter recap
 
 CI makes Android builds and checks repeatable. Run tests and lint on changes, use the Gradle wrapper, keep signing secrets away from untrusted pull requests, and upload traceable artifacts for review.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

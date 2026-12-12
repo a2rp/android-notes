@@ -198,3 +198,7 @@ The example assumes a Compose project with the relevant imports and theme alread
 - Compose functions describe UI, and state drives interactive updates.
 - `remember` is useful for simple UI state but is not durable storage.
 - Change one thing at a time and inspect the first meaningful error.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

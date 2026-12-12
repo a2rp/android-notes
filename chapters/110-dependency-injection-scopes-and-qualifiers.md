@@ -113,3 +113,7 @@ Production can provide `Dispatchers.IO` and a real decoder. A test can provide a
 ## Chapter recap
 
 Inject dependencies through constructors, match their scope to their lifetime, and use qualifiers for same-type roles. DI frameworks manage object graphs, while testability still depends on clear boundaries and replaceable collaborators.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

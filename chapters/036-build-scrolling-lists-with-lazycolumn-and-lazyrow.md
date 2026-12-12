@@ -191,3 +191,7 @@ A full production row should also expose appropriate semantics and ripple behavi
 - Keep item state in the data source rather than positional UI state.
 - Design loading, empty, and error states explicitly.
 - Keep scrolling and row behavior predictable and accessible.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

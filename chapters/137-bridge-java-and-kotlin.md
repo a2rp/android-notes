@@ -94,3 +94,7 @@ For `"  Notes  "`, the result is `"Notes"`. For null or a blank string, it retur
 ## Chapter recap
 
 Java and Kotlin interoperate directly, but platform nullability, generated JVM signatures, mutable collections, and asynchronous APIs need deliberate design. Annotate contracts, keep Java-facing APIs clear, and avoid blocking bridges for coroutines.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

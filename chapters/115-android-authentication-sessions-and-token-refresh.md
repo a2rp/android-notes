@@ -82,3 +82,7 @@ The mutex allows only one refresh operation at a time within this manager. Produ
 ## Chapter recap
 
 Use supported sign-in flows, treat tokens as secrets, coordinate refresh, and clear session state deliberately. Authentication in the client is not a replacement for server-side authorization.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

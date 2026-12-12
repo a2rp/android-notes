@@ -190,3 +190,7 @@ The title receives the flexible space. Duration and status use their content wid
 - Arrangement and alignment control placement.
 - Modifier order can alter layout and drawing.
 - Account for insets and large text instead of relying on fixed device assumptions.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

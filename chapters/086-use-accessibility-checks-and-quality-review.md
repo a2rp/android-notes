@@ -79,3 +79,7 @@ The label identifies the field, and the text explains the error instead of relyi
 ## Chapter recap
 
 Use clear semantics, sufficient contrast, scalable text, generous touch targets, and predictable navigation. Combine automated checks with screen-reader and user testing.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

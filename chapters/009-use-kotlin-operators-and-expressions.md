@@ -227,3 +227,7 @@ At least one hour: true
 - Parentheses clarify grouping and precedence.
 - String templates make messages readable.
 - Use bitwise operators only when the problem benefits from bits.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

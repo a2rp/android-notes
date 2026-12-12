@@ -219,3 +219,7 @@ The empty-course case is handled explicitly. Otherwise, the number of completed 
 - `copy` creates a modified value without changing the original.
 - Enums represent a fixed set of allowed choices.
 - Use data classes for variable records and enums for finite categories.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

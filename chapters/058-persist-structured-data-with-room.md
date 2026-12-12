@@ -158,3 +158,7 @@ The query emits the open task list as it changes. The update targets one record 
 - Use Flow for observable query results and suspend functions for mutations.
 - Keep database access behind a repository.
 - Plan and test migrations to preserve existing user data.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

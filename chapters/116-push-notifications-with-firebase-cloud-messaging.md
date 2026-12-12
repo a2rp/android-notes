@@ -69,3 +69,7 @@ The handler validates the identifier, limits untrusted title length, and routes 
 ## Chapter recap
 
 Push messages are hints that prompt an app to refresh or notify. Keep payloads minimal, manage installation tokens securely, handle background limits, and respect notification permissions and user settings.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

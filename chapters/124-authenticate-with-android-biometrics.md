@@ -91,3 +91,7 @@ In an app, keep the action close to the successful authentication callback and a
 ## Chapter recap
 
 `BiometricPrompt` provides system-managed local authentication. Keep protected actions scoped, handle cancellation and fallback, never persist a permanent success flag, and use Keystore-backed cryptographic operations when the security design requires them.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

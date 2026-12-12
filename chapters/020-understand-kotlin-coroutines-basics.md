@@ -195,3 +195,7 @@ This is an Android-oriented example and assumes the appropriate lifecycle, corou
 - Use lifecycle-aware scopes for screen-related work.
 - Choose dispatchers based on the type of work.
 - Expose loading, success, and error states and handle cancellation correctly.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

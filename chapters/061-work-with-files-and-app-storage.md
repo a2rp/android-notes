@@ -134,3 +134,7 @@ The caller can display a blank draft if `load()` fails because the file does not
 ## Chapter recap
 
 Choose storage by ownership, lifetime, and access needs. Use internal storage for private app files, cache only for recreatable data, Room for structured records, and system pickers for user-selected shared documents.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

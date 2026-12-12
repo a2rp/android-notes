@@ -123,3 +123,7 @@ The second query arrives before the first debounce window ends, so `a` is skippe
 
 Use `runTest`, a shared test scheduler, and a test Main dispatcher. Assert emissions or state instead of wall-clock timing, and cancel collectors for infinite streams.
 
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

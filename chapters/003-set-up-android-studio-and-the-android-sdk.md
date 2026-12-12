@@ -195,3 +195,7 @@ The report makes the distinction between a successful build and a successful lau
 - A successful starter app run checks the whole build and install path.
 - Emulators and physical devices provide complementary testing.
 - Read the first meaningful error and verify behavior after a build.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -248,3 +248,7 @@ The loop visits each day's value once, adds it to the total, and conditionally i
 - `while` checks before each iteration; `do while` checks after the body.
 - Change loop state so a `while` loop can end.
 - Use `break` and `continue` only when they improve clarity.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -80,3 +80,7 @@ The receiver validates its action and schedules durable work instead of running 
 ## Chapter recap
 
 Broadcast receivers handle short event callbacks. Choose export rules deliberately, validate incoming data, unregister dynamic receivers, and delegate longer work to WorkManager or another suitable component.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

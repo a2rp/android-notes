@@ -135,3 +135,7 @@ The returned category controls filtering only. The repository still enforces whi
 - Use a navigation result for small one-time return values.
 - Use shared state for ongoing shared data.
 - Use Activity Result APIs for system interactions and keep authorization in the data layer.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

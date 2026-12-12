@@ -68,3 +68,7 @@ This sequence creates a reviewable and safer commit. If a secret is found in his
 ## Chapter recap
 
 Use focused commits, branches, `.gitignore`, and careful diff review. Keep generated artifacts and credentials out of Git, resolve conflicts based on intent, and test before merging.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -68,3 +68,7 @@ This protects common credentials in diagnostics. A production logger should also
 ## Chapter recap
 
 Use verified HTTPS, keep privileged secrets server-side, protect tokens, enforce authorization on the server, and redact logs. Treat mobile clients as inspectable and plan security across the full request lifecycle.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

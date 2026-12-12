@@ -157,3 +157,7 @@ A small Compose query can be stored with `rememberSaveable`. A ViewModel can coo
 - Persist durable user data in a database or file.
 - Save identifiers or queries and reload large data.
 - Do not depend on `onDestroy` as the only save mechanism.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

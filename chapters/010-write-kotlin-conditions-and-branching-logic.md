@@ -236,3 +236,7 @@ The range check prevents invalid scores from being treated as ordinary results. 
 - `when` is useful for readable multi-case decisions.
 - Kotlin `if` can return a value.
 - Order conditions carefully and give complicated rules meaningful names.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

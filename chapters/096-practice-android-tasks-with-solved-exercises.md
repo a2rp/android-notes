@@ -118,3 +118,7 @@ fun addIncrementsCounter() {
 ## Chapter recap
 
 These solved exercises practice validation, aggregation, state rendering, result mapping, deep-link input, background API choice, and unit testing. Rebuild each answer from the requirement to strengthen problem-solving skills.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

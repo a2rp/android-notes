@@ -103,3 +103,7 @@ The tests check boundaries, a typical value, and invalid input. Boundary cases s
 ## Chapter recap
 
 Unit tests protect isolated logic. Use Arrange-Act-Assert, inject unstable dependencies, test boundary cases, and write descriptive tests that focus on one behavior.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

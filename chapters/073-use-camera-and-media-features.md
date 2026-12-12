@@ -94,3 +94,7 @@ The callback runs only when a URI is selected. The parent can store the URI or c
 ## Chapter recap
 
 Choose CameraX for in-app capture, a system picker for selecting existing media, and context-aware permission requests. Treat media URIs as handles, bind camera work to lifecycle, and provide alternatives when access is denied.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

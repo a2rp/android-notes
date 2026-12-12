@@ -78,3 +78,7 @@ Attach this explicit pending intent to the widget's open action. The Activity sh
 ## Chapter recap
 
 Widgets provide glanceable, periodically refreshed content outside the app. Design for multiple sizes, read persisted state, update efficiently, and validate widget actions.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

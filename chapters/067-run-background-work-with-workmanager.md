@@ -109,3 +109,7 @@ The worker loads the report by ID, uploads it, and returns success only when the
 ## Chapter recap
 
 Use WorkManager for durable, deferrable jobs. Define constraints, use unique work to control duplicates, pass small identifiers, observe job state, and choose retry behavior based on whether an error is temporary.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

@@ -108,3 +108,7 @@ For `125000L`, the output is `2:05`. A production player should also handle unkn
 ## Chapter recap
 
 Media3 provides playback building blocks, but the app still needs clear state handling and lifecycle ownership. Release foreground players, use a service for background playback, respond to audio focus, and provide accessible controls and useful errors.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

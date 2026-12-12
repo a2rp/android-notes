@@ -213,3 +213,7 @@ The solution separates selection, transformation, counting, and the any-match te
 - `map`, `filter`, `count`, `any`, and `all` express common collection tasks.
 - Use `it` only when the lambda remains easy to read.
 - Give complex or reused logic a descriptive function name.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

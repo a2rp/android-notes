@@ -177,3 +177,7 @@ For 5 tasks with 2 complete, the result is total 5, completed 2, remaining 3, an
 ## Chapter recap
 
 The study tracker combines durable Room storage, a repository boundary, ViewModel state, and a Compose screen. Build and test each layer, handle empty and invalid states, and migrate data safely as the project grows.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.

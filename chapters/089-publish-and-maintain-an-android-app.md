@@ -66,3 +66,7 @@ The thresholds here are illustrative, not universal targets. Teams should define
 ## Chapter recap
 
 Publish accurately, roll out carefully, monitor quality, and keep supporting the app. Safe upgrades, user data handling, and timely maintenance are part of release engineering.
+
+## Further reading
+
+- [Official documentation](https://developer.android.com/develop) - consult the primary documentation for this chapter topic and current details.
